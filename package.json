@@ -17,6 +17,6 @@
   "author": "SEOSiri <info@seosiri.com> (https://www.seosiri.com)",
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^3.0.0"
+    "wrangler": "^4.175.0"
   }
 }
