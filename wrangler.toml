@@ -1,42 +1,135 @@
 name = "cloudflare-security-txt"
 main = "index.js"
 compatibility_date = "2026-12-18"
-"observability": {
-		"enabled": true 
-	},
-    "workers_dev": false,
-    "routes": [
-    { "pattern": "cookie.us.ci/.well-known/security.txt", "zone_name": "cookie.us.ci" },
-    { "pattern": "pixel.kz.ci/.well-known/security.txt", "zone_name": "pixel.kz.ci" },
-    { "pattern": "pixels.de5.net/.well-known/security.txt", "zone_name": "pixel.de5.net" },
-    { "pattern": "melonn.xwx.me/.well-known/security.txt", "zone_name": "melonn.xwx.me" },
-    { "pattern": "ertt.de5.net/.well-known/security.txt", "zone_name": "ertt.de5.net" },
-    { "pattern": "greys.kz.ci/.well-known/security.txt", "zone_name": "greys.kz.ci" },
-    { "pattern": "cookie.kz.ci/.well-known/security.txt", "zone_name": "cookie.kz.ci" },
-    { "pattern": "grey.kz.ci/.well-known/security.txt", "zone_name": "grey.kz.ci" },
-    { "pattern": "shawnhillary.my/.well-known/security.txt", "zone_name": "shawnhillary.my" },
-    { "pattern": "repr.cc.cd/.well-known/security.txt", "zone_name": "repr.cc.cd" },
-    { "pattern": "readne.my/.well-known/security.txt", "zone_name": "readne.my" },
-    { "pattern": "grey.loc.cc/.well-known/security.txt", "zone_name": "grey.loc.cc" },
-    { "pattern": "zxen.dpdns.org/.well-known/security.txt", "zone_name": "zxen.dpdns.org" },
-    { "pattern": "reaver.de5.net/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "rear.sryze.cc/.well-known/security.txt", "zone_name": "rear.sryze.cc" },
-    { "pattern": "greys.pp.ua/.well-known/security.txt", "zone_name": "greys.pp.ua" },
-    { "pattern": "shawn.pp.ua/.well-known/security.txt", "zone_name": "shawn.pp.ua" },
-    { "pattern": "ge.kk5.uk/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.ipv64.net/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.kk5.uk/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "pine.nx.kg/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "pixelx.isroot.in/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.zone.cf/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.ee.cd/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "shawn.int.yt/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "zxn.qd.je/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "qr.new.tg/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.co.ink/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.zh.kg/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.wwxx.uk/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "grey.abrdns.com/.well-known/security.txt", "zone_name": "reaver.de5.net" },
-    { "pattern": "cookie.l.cd/.well-known/security.txt", "zone_name": "reaver.de5.net" }
-  ]
-}
+workers_dev = false
+
+[observability]
+enabled = true
+
+[[routes]]
+pattern = "cookie.us.ci/.well-known/security.txt"
+zone_name = "cookie.us.ci"
+
+[[routes]]
+pattern = "pixel.kz.ci/.well-known/security.txt"
+zone_name = "pixel.kz.ci"
+
+[[routes]]
+pattern = "pixels.de5.net/.well-known/security.txt"
+zone_name = "pixels.de5.net"
+
+[[routes]]
+pattern = "melonn.xwx.me/.well-known/security.txt"
+zone_name = "melonn.xwx.me"
+
+[[routes]]
+pattern = "ertt.de5.net/.well-known/security.txt"
+zone_name = "ertt.de5.net"
+
+[[routes]]
+pattern = "greys.kz.ci/.well-known/security.txt"
+zone_name = "greys.kz.ci"
+
+[[routes]]
+pattern = "cookie.kz.ci/.well-known/security.txt"
+zone_name = "cookie.kz.ci"
+
+[[routes]]
+pattern = "grey.kz.ci/.well-known/security.txt"
+zone_name = "grey.kz.ci"
+
+[[routes]]
+pattern = "shawnhillary.my/.well-known/security.txt"
+zone_name = "shawnhillary.my"
+
+[[routes]]
+pattern = "repr.cc.cd/.well-known/security.txt"
+zone_name = "repr.cc.cd"
+
+[[routes]]
+pattern = "readne.my/.well-known/security.txt"
+zone_name = "readne.my"
+
+[[routes]]
+pattern = "grey.loc.cc/.well-known/security.txt"
+zone_name = "grey.loc.cc"
+
+[[routes]]
+pattern = "zxen.dpdns.org/.well-known/security.txt"
+zone_name = "zxen.dpdns.org"
+
+[[routes]]
+pattern = "reaver.de5.net/.well-known/security.txt"
+zone_name = "reaver.de5.net"
+
+[[routes]]
+pattern = "rear.sryze.cc/.well-known/security.txt"
+zone_name = "rear.sryze.cc"
+
+[[routes]]
+pattern = "greys.pp.ua/.well-known/security.txt"
+zone_name = "greys.pp.ua"
+
+[[routes]]
+pattern = "shawn.pp.ua/.well-known/security.txt"
+zone_name = "shawn.pp.ua"
+
+[[routes]]
+pattern = "ge.kk5.uk/.well-known/security.txt"
+zone_name = "ge.kk5.uk"
+
+[[routes]]
+pattern = "grey.ipv64.net/.well-known/security.txt"
+zone_name = "grey.ipv64.net"
+
+[[routes]]
+pattern = "grey.kk5.uk/.well-known/security.txt"
+zone_name = "grey.kk5.uk"
+
+[[routes]]
+pattern = "pine.nx.kg/.well-known/security.txt"
+zone_name = "pine.nx.kg"
+
+[[routes]]
+pattern = "pixelx.isroot.in/.well-known/security.txt"
+zone_name = "pixelx.isroot.in"
+
+[[routes]]
+pattern = "grey.zone.cf/.well-known/security.txt"
+zone_name = "grey.zone.cf"
+
+[[routes]]
+pattern = "grey.ee.cd/.well-known/security.txt"
+zone_name = "grey.ee.cd"
+
+[[routes]]
+pattern = "shawn.int.yt/.well-known/security.txt"
+zone_name = "shawn.int.yt"
+
+[[routes]]
+pattern = "zxn.qd.je/.well-known/security.txt"
+zone_name = "zxn.qd.je"
+
+[[routes]]
+pattern = "qr.new.tg/.well-known/security.txt"
+zone_name = "qr.new.tg"
+
+[[routes]]
+pattern = "grey.co.ink/.well-known/security.txt"
+zone_name = "grey.co.ink"
+
+[[routes]]
+pattern = "grey.zh.kg/.well-known/security.txt"
+zone_name = "grey.zh.kg"
+
+[[routes]]
+pattern = "grey.wwxx.uk/.well-known/security.txt"
+zone_name = "grey.wwxx.uk"
+
+[[routes]]
+pattern = "grey.abrdns.com/.well-known/security.txt"
+zone_name = "grey.abrdns.com"
+
+[[routes]]
+pattern = "cookie.l.cd/.well-known/security.txt"
+zone_name = "cookie.l.cd"
