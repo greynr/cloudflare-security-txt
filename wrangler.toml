@@ -2,6 +2,7 @@ name = "cloudflare-security-txt"
 main = "index.js"
 compatibility_date = "2026-12-18"
 workers_dev = false
+preview_urls = false
 
 [observability]
 enabled = true
@@ -75,61 +76,64 @@ pattern = "shawn.pp.ua/.well-known/security.txt"
 zone_name = "shawn.pp.ua"
 
 [[routes]]
-pattern = "ge.kk5.uk/.well-known/security.txt"
-zone_name = "ge.kk5.uk"
-
-[[routes]]
 pattern = "grey.ipv64.net/.well-known/security.txt"
 zone_name = "grey.ipv64.net"
 
-[[routes]]
-pattern = "grey.kk5.uk/.well-known/security.txt"
-zone_name = "grey.kk5.uk"
+# Disabled: these zones are not on the Cloudflare account yet (error 10083).
+# Add each domain to Cloudflare, then uncomment its block.
 
-[[routes]]
-pattern = "pine.nx.kg/.well-known/security.txt"
-zone_name = "pine.nx.kg"
+# [[routes]]
+# pattern = "ge.kk5.uk/.well-known/security.txt"
+# zone_name = "ge.kk5.uk"
 
-[[routes]]
-pattern = "pixelx.isroot.in/.well-known/security.txt"
-zone_name = "pixelx.isroot.in"
+# [[routes]]
+# pattern = "grey.kk5.uk/.well-known/security.txt"
+# zone_name = "grey.kk5.uk"
 
-[[routes]]
-pattern = "grey.zone.cf/.well-known/security.txt"
-zone_name = "grey.zone.cf"
+# [[routes]]
+# pattern = "pine.nx.kg/.well-known/security.txt"
+# zone_name = "pine.nx.kg"
 
-[[routes]]
-pattern = "grey.ee.cd/.well-known/security.txt"
-zone_name = "grey.ee.cd"
+# [[routes]]
+# pattern = "pixelx.isroot.in/.well-known/security.txt"
+# zone_name = "pixelx.isroot.in"
 
-[[routes]]
-pattern = "shawn.int.yt/.well-known/security.txt"
-zone_name = "shawn.int.yt"
+# [[routes]]
+# pattern = "grey.zone.cf/.well-known/security.txt"
+# zone_name = "grey.zone.cf"
 
-[[routes]]
-pattern = "zxn.qd.je/.well-known/security.txt"
-zone_name = "zxn.qd.je"
+# [[routes]]
+# pattern = "grey.ee.cd/.well-known/security.txt"
+# zone_name = "grey.ee.cd"
 
-[[routes]]
-pattern = "qr.new.tg/.well-known/security.txt"
-zone_name = "qr.new.tg"
+# [[routes]]
+# pattern = "shawn.int.yt/.well-known/security.txt"
+# zone_name = "shawn.int.yt"
 
-[[routes]]
-pattern = "grey.co.ink/.well-known/security.txt"
-zone_name = "grey.co.ink"
+# [[routes]]
+# pattern = "zxn.qd.je/.well-known/security.txt"
+# zone_name = "zxn.qd.je"
 
-[[routes]]
-pattern = "grey.zh.kg/.well-known/security.txt"
-zone_name = "grey.zh.kg"
+# [[routes]]
+# pattern = "qr.new.tg/.well-known/security.txt"
+# zone_name = "qr.new.tg"
 
-[[routes]]
-pattern = "grey.wwxx.uk/.well-known/security.txt"
-zone_name = "grey.wwxx.uk"
+# [[routes]]
+# pattern = "grey.co.ink/.well-known/security.txt"
+# zone_name = "grey.co.ink"
 
-[[routes]]
-pattern = "grey.abrdns.com/.well-known/security.txt"
-zone_name = "grey.abrdns.com"
+# [[routes]]
+# pattern = "grey.zh.kg/.well-known/security.txt"
+# zone_name = "grey.zh.kg"
 
-[[routes]]
-pattern = "cookie.l.cd/.well-known/security.txt"
-zone_name = "cookie.l.cd"
+# [[routes]]
+# pattern = "grey.wwxx.uk/.well-known/security.txt"
+# zone_name = "grey.wwxx.uk"
+
+# [[routes]]
+# pattern = "grey.abrdns.com/.well-known/security.txt"
+# zone_name = "grey.abrdns.com"
+
+# [[routes]]
+# pattern = "cookie.l.cd/.well-known/security.txt"
+# zone_name = "cookie.l.cd"
