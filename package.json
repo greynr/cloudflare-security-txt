@@ -1,11 +1,12 @@
+
 {
   "name": "cloudflare-security-txt",
   "version": "1.0.0",
   "description": "Deploy an RFC 9116 compliant security.txt on Cloudflare Workers",
   "main": "index.js",
   "scripts": {
-    "deploy": "wrangler deploy",
-    "start": "wrangler dev"
+    "deploy": "npx --yes wrangler@latest deploy",
+    "start": "npx --yes wrangler@latest dev"
   },
   "keywords": [
     "cloudflare",
@@ -15,8 +16,5 @@
     "vulnerability-disclosure"
   ],
   "author": "SEOSiri <info@seosiri.com> (https://www.seosiri.com)",
-  "license": "MIT",
-  "devDependencies": {
-    "wrangler": "^4.175.0"
-  }
+  "license": "MIT"
 }
