@@ -45,6 +45,7 @@ const ALLOWED_HOSTS = new Set([
   "grey.zone.cf",
   "pine.nx.kg",
   "qr.new.tg",
+  "grey.localhost.cc",
 ]);
 
 function normalizeHostname(hostname) {
