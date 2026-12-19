@@ -17,46 +17,38 @@ This Cloudflare Worker provides a 100% free, lightweight, and serverless solutio
 
 ---
 
-## Enterprise-Grade Features
+## Features
 
-*   **⚙️ Dynamic Auto-Expiration (Zero Maintenance):** Under RFC 9116, the \`Expires:\` field is strictly mandatory. To prevent your policy from expiring and throwing critical warnings on automated corporate compliance scanners, this worker automatically calculates and updates the expiration date to exactly 1 year in the future in real-time.
-*   **🔐 Dual Route Serving (Security.txt + PGP Signature):** Supports serving both your raw security policy (\`/.well-known/security.txt\`) and its associated PGP cryptographic signature (\`/.well-known/security.txt.sig\`) natively.
-*   **🌐 Global CORS Enablement (\`Access-Control-Allow-Origin: *\`):** Enforces wildcard CORS headers, allowing automated global security scanners, compliance bots, and browser extensions to parse your security files cleanly via AJAX/fetch requests without being blocked by browser security.
+*   **Serves `/.well-known/security.txt`** from the edge for each allow-listed hostname, with `Canonical:` set per host.
+*   **Hardened response:** `text/plain; charset=utf-8`, `Cache-Control: public, max-age=3600`, `X-Content-Type-Options: nosniff`.
+*   **Everything else passes through** to your origin (`fetch(request)`), so the site itself is untouched.
+*   **Exact-host allow-list:** only hostnames in `ALLOWED_HOSTS` (in `index.js`) are served.
+
+> `Expires:` is a fixed date in `index.js` (currently `2027-12-01`). RFC 9116 requires it, so update it before it passes.
 
 ---
 
 ## Quick Deployment
 
-### Method 1: Using the Cloudflare Dashboard
-1. Create a new blank Worker named \`cloudflare-security-txt\` in your Cloudflare dashboard.
-2. Copy the code from \`index.js\` and paste it into the Cloudflare code editor, adjusting your business contacts.
-3. Click **Deploy**.
-4. Go to the Worker's **Settings/Triggers** tab, click **Add Route**, and bind it to your domain:
-   \`*yourdomain.com/.well-known/security.txt\`
-   *(Optional: Add another route for \`*yourdomain.com/.well-known/security.txt.sig\` if you use PGP signatures).*
-5. Set the Failure Mode to **Fail open (proceed)** to ensure your site is completely fail-safe.
-
-### Method 2: Local Development with Wrangler
-\`\`\`bash
-# 1. Clone the repository
+```bash
 git clone https://github.com/SEOSiri-Official/cloudflare-security-txt.git
 cd cloudflare-security-txt
-
-# 2. Install dependencies
 npm install
-
-# 3. Authenticate and deploy
+npx wrangler login
 npm run deploy
-\`\`\`
+```
+
+Edit `wrangler.toml` to list your own routes (the zone must be on your Cloudflare account) and add the same hostnames to `ALLOWED_HOSTS` in `index.js`. Routes are exact-host patterns such as `example.com/.well-known/security.txt`.
 
 ---
 
 ## Configuration
 
-Customize your \`security.txt\` values directly inside \`index.js\`:
+Edit `securityTxtFor()` in `index.js`:
 
-*   \`Contact\`: Your security email (e.g., \`mailto:info@seosiri.com\`) or your secure contact page URL (e.g., \`https://www.seosiri.com/p/contact-us.html\`).
-*   \`SECURITY_SIG_CONTENT\`: Paste your GPG/PGP cleartext signature block here to support cryptographic verification.
+*   `Contact`: your security email (`mailto:...`) or contact page URL.
+*   `Expires`: ISO 8601 date, ideally less than a year ahead.
+*   `security.txt.asc` in this repo is an optional clearsigned copy; it is not served by the Worker.
 
 ---
 
