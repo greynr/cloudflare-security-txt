@@ -137,3 +137,7 @@ zone_name = "grey.ipv64.net"
 # [[routes]]
 # pattern = "cookie.l.cd/.well-known/security.txt"
 # zone_name = "cookie.l.cd"
+
+# [[routes]]
+# pattern = "grey.localhost.cc/.well-known/security.txt"
+# zone_name = "grey.localhost.cc"
