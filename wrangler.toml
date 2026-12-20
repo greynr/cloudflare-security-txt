@@ -79,6 +79,10 @@ zone_name = "shawn.pp.ua"
 pattern = "grey.ipv64.net/.well-known/security.txt"
 zone_name = "grey.ipv64.net"
 
+[[routes]]
+pattern = "grey.fj.kg/.well-known/security.txt"
+zone_name = "grey.fj.kg"
+
 # Disabled: these zones are not on the Cloudflare account yet (error 10083).
 # Add each domain to Cloudflare, then uncomment its block.
 
