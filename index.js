@@ -30,6 +30,7 @@ const ALLOWED_HOSTS = new Set([
   "greys.pp.ua",
   "shawn.pp.ua",
   "grey.ipv64.net",
+  "grey.fj.kg",
   // Routes currently commented out in wrangler.toml (zones not on the account yet)
   "grey.co.ink",
   "grey.kk5.uk",
