@@ -24,10 +24,6 @@ pattern = "grey.fj.kg/.well-known/security.txt"
 zone_name = "grey.fj.kg"
 
 [[routes]]
-pattern = "grey.ipv64.net/.well-known/security.txt"
-zone_name = "grey.ipv64.net"
-
-[[routes]]
 pattern = "grey.kz.ci/.well-known/security.txt"
 zone_name = "grey.kz.ci"
 
@@ -113,6 +109,10 @@ zone_name = "zxen.dpdns.org"
 # [[routes]]
 # pattern = "grey.ee.cd/.well-known/security.txt"
 # zone_name = "grey.ee.cd"
+
+# [[routes]]
+# pattern = "grey.ipv64.net/.well-known/security.txt"
+# zone_name = "grey.ipv64.net"
 
 # [[routes]]
 # pattern = "grey.kk5.uk/.well-known/security.txt"
