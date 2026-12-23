@@ -80,10 +80,6 @@ pattern = "shawnhillary.my/.well-known/security.txt"
 zone_name = "shawnhillary.my"
 
 [[routes]]
-pattern = "xyz.kk0.uk/.well-known/security.txt"
-zone_name = "xyz.kk0.uk"
-
-[[routes]]
 pattern = "zxen.dpdns.org/.well-known/security.txt"
 zone_name = "zxen.dpdns.org"
 
@@ -149,6 +145,10 @@ zone_name = "zxen.dpdns.org"
 # [[routes]]
 # pattern = "shawn.int.yt/.well-known/security.txt"
 # zone_name = "shawn.int.yt"
+
+# [[routes]]
+# pattern = "xyz.kk0.uk/.well-known/security.txt"
+# zone_name = "xyz.kk0.uk"
 
 # [[routes]]
 # pattern = "zxn.qd.je/.well-known/security.txt"
