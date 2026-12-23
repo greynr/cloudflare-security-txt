@@ -1,4 +1,0 @@
-Canonical: https://pixels.de5.net/.well-known/security.txt
-Contact: mailto:admin@pixels.de5.net
-Expires: 2027-12-01T00:00:00Z
-Preferred-Languages: en

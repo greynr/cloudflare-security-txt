@@ -4,7 +4,7 @@ Easily deploy a fully RFC 9116-compliant, enterprise-grade vulnerability disclos
 
 Built by [SEOSiri](https://www.seosiri.com) · [MIT License](LICENSE)
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/SEOSiri-Official/cloudflare-security-txt)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/greynr/cloudflare-security-txt)
 ---
 
 ## Why this is necessary
@@ -21,6 +21,7 @@ This Cloudflare Worker provides a 100% free, lightweight, and serverless solutio
 
 *   **Serves `/.well-known/security.txt`** from the edge for each allow-listed hostname, with `Canonical:` set per host.
 *   **Hardened response:** `text/plain; charset=utf-8`, `Cache-Control: public, max-age=3600`, `X-Content-Type-Options: nosniff`.
+*   **HTTPS and read-only:** HTTP requests for the file redirect to HTTPS; methods other than `GET` and `HEAD` get `405`.
 *   **Everything else passes through** to your origin (`fetch(request)`), so the site itself is untouched.
 *   **Exact-host allow-list:** only hostnames in `ALLOWED_HOSTS` (in `index.js`) are served.
 
@@ -31,9 +32,9 @@ This Cloudflare Worker provides a 100% free, lightweight, and serverless solutio
 ## Quick Deployment
 
 ```bash
-git clone https://github.com/SEOSiri-Official/cloudflare-security-txt.git
+git clone https://github.com/greynr/cloudflare-security-txt.git
 cd cloudflare-security-txt
-npm install
+npm ci
 npx wrangler login
 npm run deploy
 ```
@@ -48,7 +49,12 @@ Edit `securityTxtFor()` in `index.js`:
 
 *   `Contact`: your security email (`mailto:...`) or contact page URL.
 *   `Expires`: ISO 8601 date, ideally less than a year ahead.
-*   `security.txt.asc` in this repo is an optional clearsigned copy; it is not served by the Worker.
+
+---
+
+## Development
+
+Run `npm test` before opening a pull request. Changes to `main` go through a pull request that must pass the `test` check.
 
 ---
 
