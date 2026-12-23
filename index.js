@@ -30,7 +30,6 @@ const ALLOWED_HOSTS = new Set([
   "shawn.name.my",
   "shawn.pp.ua",
   "shawnhillary.my",
-  "xyz.kk0.uk",
   "zxen.dpdns.org",
   // Routes commented out in wrangler.toml (zones not on the account yet, A-Z)
   "cookie.l.cd",
@@ -48,6 +47,7 @@ const ALLOWED_HOSTS = new Set([
   "pixelx.isroot.in",
   "qr.new.tg",
   "shawn.int.yt",
+  "xyz.kk0.uk",
   "zxn.qd.je",
 ]);
 
