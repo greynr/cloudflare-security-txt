@@ -2,7 +2,7 @@
 
 Easily deploy a fully RFC 9116-compliant, enterprise-grade vulnerability disclosure policy (`security.txt`) on your domain using Cloudflare Workers.
 
-Built by [SEOSiri](https://www.seosiri.com) · [MIT License](LICENSE)
+[MIT License](LICENSE)
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/greynr/cloudflare-security-txt)
 ---
@@ -55,17 +55,3 @@ Edit `securityTxtFor()` in `index.js`:
 ## Development
 
 Run `npm test` before opening a pull request. Changes to `main` go through a pull request that must pass the `test` check.
-
----
-
-## Corporate & Strategic Partnerships
-
-For advanced B2B digital engineering, full-stack application development, or AI-search visibility audits (AEO/GEO), please connect with us:
-
-*   **Official Website:** [seosiri.com](https://www.seosiri.com)
-*   **B2B AI Visibility Playbook:** [Sitemap-to-LLM AI Crawling Strategy](https://www.seosiri.com/2026/06/earned-media-startups.html)
-*   **Contact Email:** [info@seosiri.com](mailto:info@seosiri.com)
-
----
-
-**SEOSiri** · [seosiri.com](https://www.seosiri.com) · MIT License · 2026
