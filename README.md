@@ -39,7 +39,7 @@ npx wrangler login
 npm run deploy
 ```
 
-Edit `wrangler.toml` to list your own routes (the zone must be on your Cloudflare account) and add the same hostnames to `ALLOWED_HOSTS` in `index.js`. Routes are exact-host patterns such as `example.com/.well-known/security.txt`.
+Edit `wrangler.toml` to list your own routes (the zone must be on your Cloudflare account) and add the same hostnames to `ALLOWED_HOSTS` in `index.js`. Routes are exact-host patterns such as `example.com/.well-known/security.txt`. The `*/*` route on `pixels.de5.net` also covers its Cloudflare for SaaS custom hostnames.
 
 ---
 
