@@ -2,52 +2,54 @@
 
 function securityTxtFor(hostname) {
   return `Canonical: https://${hostname}/.well-known/security.txt
-Contact: mailto:admin@pixels.de5.net
+Contact: mailto:security@${hostname}
 Expires: 2027-12-01T00:00:00Z
 Preferred-Languages: en
 `;
 }
 
-// Exact hostnames only: the routes in wrangler.toml match exact hosts,
-// so wildcard entries would never be reached.
+// Exact hostnames only. Hosts without their own route in wrangler.toml
+// are reached through the */* route on pixels.de5.net.
 const ALLOWED_HOSTS = new Set([
-  // Active routes (A-Z)
+  // Served hostnames (A-Z)
   "cookie.kz.ci",
-  "cookie.us.ci",
-  "ertt.de5.net",
-  "grey.fj.kg",
-  "grey.kz.ci",
-  "grey.loc.cc",
-  "greys.kz.ci",
-  "greys.pp.ua",
-  "melonn.xwx.me",
-  "pixel.kz.ci",
-  "pixels.de5.net",
-  "readne.my",
-  "rear.sryze.cc",
-  "reaver.de5.net",
-  "repr.cc.cd",
-  "shawn.name.my",
-  "shawn.pp.ua",
-  "shawnhillary.my",
-  "zxen.dpdns.org",
-  // Routes commented out in wrangler.toml (zones not on the account yet, A-Z)
   "cookie.l.cd",
+  "cookie.us.ci",
+  "elysian.us.mw",
+  "ertt.de5.net",
   "ge.kk5.uk",
   "grey.abrdns.com",
   "grey.co.ink",
   "grey.ee.cd",
+  "grey.fj.kg",
+  "grey.fs.kg",
   "grey.ipv64.net",
   "grey.kk5.uk",
+  "grey.kz.ci",
+  "grey.loc.cc",
   "grey.localhost.cc",
+  "grey.rr.kg",
   "grey.wwxx.uk",
   "grey.zh.kg",
   "grey.zone.cf",
+  "greys.kz.ci",
+  "greys.pp.ua",
+  "melonn.xwx.me",
   "pine.nx.kg",
+  "pixel.kz.ci",
+  "pixels.de5.net",
   "pixelx.isroot.in",
   "qr.new.tg",
+  "readne.my",
+  "rear.sryze.cc",
+  "reaver.de5.net",
+  "repr.cc.cd",
   "shawn.int.yt",
+  "shawn.name.my",
+  "shawn.pp.ua",
+  "shawnhillary.my",
   "xyz.kk0.uk",
+  "zxen.dpdns.org",
   "zxn.qd.je",
 ]);
 
